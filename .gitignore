@@ -1,0 +1,7 @@
+**/node_modules/
+**/.env
+**/build/
+**/.dart_tool/
+**/*.jks
+**/key.properties
+**/__pycache__/
